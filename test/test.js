@@ -1,4 +1,16 @@
 
+/* 
+File: index.html
+Author: Tóth Gergely
+Copyright: 2026, Tóth Gergely
+Group: Szoft/I/N
+Date: 2026-02-17
+Github: https://github.com/togethHUN/tepentagon
+Licenc: GNU GPL
+*/
+
+
+
 const assert = require('chai').assert;
 const { calcArea } = require('../src/app'); 
 
