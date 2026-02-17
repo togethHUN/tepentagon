@@ -11,8 +11,8 @@ Licenc: GNU GPL
 
 
 
-const assert = require('chai').assert;
-const { calcArea } = require('../src/app'); 
+import { assert } from 'chai';
+import { calcArea } from '../src/app.js';
 
 describe('Pentagon területszámítás tesztelése', () => {
     describe('Normál tesztesetek', () => {
@@ -43,13 +43,13 @@ describe('Pentagon területszámítás tesztelése', () => {
         });
 
 
-        describe('Hibás tesztesetek', function() {
-        it('in: szoveg, out: 0', function() {
+        describe('Hibás tesztesetek', () => {
+        it('in: szoveg, out: 0', () => {
             const expected = 0;
             const actual = calcArea("szoveg");
             assert.equal(actual, expected);
         });
-        it('in: -5, out: 0', function() {
+        it('in: -5, out: 0', () => {
             const expected = 0;
             const actual = calcArea(-5);
             assert.equal(actual, expected);
