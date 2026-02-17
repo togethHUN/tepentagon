@@ -8,10 +8,17 @@ const doc = {
     pentagonArea: document.getElementById('pentagonArea')
 }
 
-doc.pentaForm.addEventListener('submit', (e) => {
-    e.preventDefault()
-    render()
-})
+
+try {
+    doc.pentaForm.addEventListener('submit', (e) => {
+        e.preventDefault()
+        render()
+    })
+} catch (error) {
+    
+}
+
+
 
 function render() {
     const sideLength = doc.sideLength.value
@@ -23,3 +30,7 @@ function render() {
 function calcArea(sideLength) {
     return Math.sqrt(25+10*Math.sqrt(5)) / 4 * Math.pow(sideLength, 2)
 }
+
+
+export {calcArea}
+
