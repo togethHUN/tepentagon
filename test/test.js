@@ -1,6 +1,6 @@
 
 /* 
-File: index.html
+File: test.js
 Author: Tóth Gergely
 Copyright: 2026, Tóth Gergely
 Group: Szoft/I/N
